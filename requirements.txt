@@ -1,0 +1,9 @@
+pandas
+numpy
+pypdf
+chromadb
+sentence-transformers
+groq
+fastapi
+uvicorn[standard]
+python-multipart
