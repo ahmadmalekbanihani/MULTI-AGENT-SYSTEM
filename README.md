@@ -1,4 +1,4 @@
-#TechStore AI Customer Support Multi-Agent System
+TechStore AI Customer Support Multi-Agent System
 
 Project Overview
 
